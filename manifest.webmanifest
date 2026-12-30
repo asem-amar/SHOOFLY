@@ -1,0 +1,35 @@
+{
+  "name": "سوق المزارع",
+  "short_name": "سوق المزارع",
+  "description": "سوق زراعي مصور بواجهة بسيطة وأزرار كبيرة لمنطقة شمال الجيزة: سفنكس الجديدة، الخطاطبة، أبو غالب، وردان، السادات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f8ef",
+  "theme_color": "#2e7d32",
+  "categories": ["business", "shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
